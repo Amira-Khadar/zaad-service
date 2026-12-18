@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phone Simulator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <main class="phone">
+    <div class="island"></div>
+
+    <div class="status">
+      <span>9:41</span>
+      <span>● ● ● &nbsp; Wi-Fi &nbsp; ▰</span>
+    </div>
+
+    <section id="home" class="screen home">
+      <div class="date">Friday, December 18</div>
+      <div class="clock">9:41</div>
+
+      <div class="apps">
+        <button class="app" id="phoneIcon" type="button">
+          <span class="app-icon green">☎</span>
+          <small>Phone</small>
+        </button>
+
+        <button class="app" type="button" data-app="Messages">
+          <span class="app-icon messages">●</span>
+          <small>Messages</small>
+        </button>
+
+        <button class="app" type="button" data-app="Camera">
+          <span class="app-icon camera">◉</span>
+          <small>Camera</small>
+        </button>
+
+        <button class="app" type="button" data-app="Photos">
+          <span class="app-icon photos">✿</span>
+          <small>Photos</small>
+        </button>
+
+        <button class="app" type="button" data-app="Settings">
+          <span class="app-icon settings">⚙</span>
+          <small>Settings</small>
+        </button>
+
+        <button class="app" type="button" data-app="Safari">
+          <span class="app-icon safari">◉</span>
+          <small>Safari</small>
+        </button>
+
+        <button class="app" type="button" data-app="Calendar">
+          <span class="app-icon calendar">18</span>
+          <small>Calendar</small>
+        </button>
+
+        <button class="app" type="button" data-app="Music">
+          <span class="app-icon music">♫</span>
+          <small>Music</small>
+        </button>
+      </div>
+
+      <div class="dock">
+        <span>☎</span><span>✉</span><span>◎</span><span>♫</span>
+      </div>
+    </section>
+
+    <section id="phone" class="screen app-screen hidden">
+      <button class="back" id="backHome" type="button">‹ Home</button>
+      <h2>Phone</h2>
+
+      <div class="tabs">Favourites　Recents　Contacts　<b>Keypad</b></div>
+      <div id="number" class="number"></div>
+
+      <div class="keypad">
+        <button type="button" data-digit="1">1</button>
+        <button type="button" data-digit="2">2<small>ABC</small></button>
+        <button type="button" data-digit="3">3<small>DEF</small></button>
+        <button type="button" data-digit="4">4<small>GHI</small></button>
+        <button type="button" data-digit="5">5<small>JKL</small></button>
+        <button type="button" data-digit="6">6<small>MNO</small></button>
+        <button type="button" data-digit="7">7<small>PQRS</small></button>
+        <button type="button" data-digit="8">8<small>TUV</small></button>
+        <button type="button" data-digit="9">9<small>WXYZ</small></button>
+        <button type="button" data-digit="*">*</button>
+        <button type="button" data-digit="0">0<small>+</small></button>
+        <button type="button" data-digit="#">#</button>
+      </div>
+
+      <div class="call-row">
+        <button class="call" id="callButton" type="button">☎</button>
+        <button class="delete" id="deleteButton" type="button">⌫</button>
+      </div>
+    </section>
+
+    <div id="notice" class="notice hidden">
+      <p id="noticeText"></p>
+      <button id="noticeClose" type="button">OK</button>
+    </div>
+
+    <section id="ussd" class="ussd hidden">
+      <div class="ussd-title">ZAAD</div>
+      <p id="ussdMessage"></p>
+      <input id="ussdInput" autocomplete="off" placeholder="Enter here">
+      <div class="softkeys">
+        <button id="cancelButton" type="button">CANCEL</button>
+        <button id="sendButton" type="button">SEND</button>
+      </div>
+    </section>
+
+    <div class="home-indicator" id="homeIndicator"></div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
